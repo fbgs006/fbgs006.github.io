@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AniGUI, Miraç Altun</title>
+<meta name="description" content="Une application desktop pour suivre ses animes. Projet de Miraç Altun, étudiant en BUT Informatique à Montpellier.">
+<link rel="canonical" href="https://miracaltun.me/projets/anigui.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="AniGUI, Miraç Altun">
+<meta property="og:image" content="https://miracaltun.me/img/anigui.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300;500;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <b><a href="../" style="color:inherit;font:inherit">Miraç Altun</a></b>
+  <a href="../#projets"><span lang="fr">Projets</span><span lang="en">Projects</span></a>
+  <a href="../#competences"><span lang="fr">Compétences</span><span lang="en">Skills</span></a>
+  <a href="../#parcours"><span lang="fr">Parcours</span><span lang="en">Education</span></a>
+  <a href="../#contact">Contact</a>
+  <button id="lg" type="button">EN</button>
+</div></nav>
+<main><section class="pj"><div class="wrap">
+  <h1>AniGUI</h1>
+  <p class="ctx"><span lang="fr">Une application desktop pour suivre ses animes</span><span lang="en">A desktop app to keep track of anime</span></p>
+  <dl class="facts"><div><dt><span lang="fr">Cadre</span><span lang="en">Setting</span></dt><dd><span lang="fr">Projet personnel</span><span lang="en">Personal project</span></dd></div><div><dt><span lang="fr">Période</span><span lang="en">Dates</span></dt><dd><span lang="fr">Depuis 2026</span><span lang="en">Since 2026</span></dd></div><div><dt><span lang="fr">Équipe</span><span lang="en">Team</span></dt><dd><span lang="fr">Seul, avec l'aide de l'IA</span><span lang="en">Solo, with AI assistance</span></dd></div><div><dt><span lang="fr">Outils</span><span lang="en">Tools</span></dt><dd><span lang="fr">Python, puis Tauri et Rust</span><span lang="en">Python, then Tauri and Rust</span></dd></div></dl>
+  <figure class="shot"><img src="../img/anigui.jpg" width="1440" height="850" alt="Le calendrier des sorties de la semaine.">
+<figcaption><span lang="fr">Le calendrier des sorties de la semaine.</span><span lang="en">The weekly release calendar.</span></figcaption></figure>
+  <div class="part"><h2><span lang="fr">Contexte</span><span lang="en">Context</span></h2><div><p><span lang="fr">J'utilisais ani-cli, un outil qui fonctionne en ligne de commande. Je voulais une vraie interface et un suivi plus simple de ce que je regarde, alors j'ai lancé ce projet pour moi.</span><span lang="en">I was using ani-cli, a command-line tool. I wanted a proper interface and an easier way to track what I watch, so I started this project for myself.</span></p></div></div><div class="part"><h2><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></h2><div><p><span lang="fr">L'application est développée avec l'aide de l'IA, et je préfère le dire clairement. Mon travail :</span><span lang="en">The app is built with AI assistance, and I'd rather say so clearly. My part:</span></p><ul><li><span lang="fr">Définir les fonctions et l'interface que je voulais</span><span lang="en">Defining the features and the interface I wanted</span></li><li><span lang="fr">Tester chaque version et suivre les bugs</span><span lang="en">Testing each version and tracking bugs</span></li><li><span lang="fr">Faire évoluer le projet : une première version en Python, puis un portage vers Tauri</span><span lang="en">Moving the project forward: a first version in Python, then a port to Tauri</span></li><li><span lang="fr">Publier le code et les versions sur GitHub</span><span lang="en">Publishing the code and releases on GitHub</span></li></ul></div></div><div class="part"><h2><span lang="fr">Résultat</span><span lang="en">Result</span></h2><div><p><span lang="fr">Une application pour Windows et Linux, avec recherche, calendrier des sorties et synchronisation de la liste avec le site AniList.</span><span lang="en">An app for Windows and Linux, with search, a release calendar and list sync with the AniList website.</span></p></div></div><div class="part"><h2><span lang="fr">Compétences travaillées</span><span lang="en">Skills practised</span></h2><div><ul><li><span lang="fr"><b>Analyser un besoin :</b> partir d'un problème concret et le découper en fonctions</span><span lang="en"><b>Requirements:</b> starting from a concrete problem and breaking it into features</span></li><li><span lang="fr"><b>Tester :</b> trouver un bug, le décrire et vérifier sa correction</span><span lang="en"><b>Testing:</b> finding a bug, describing it and checking the fix</span></li><li><span lang="fr"><b>Utiliser une API web :</b> relier l'application à AniList</span><span lang="en"><b>Using a web API:</b> connecting the app to AniList</span></li><li><span lang="fr"><b>Travailler avec l'IA :</b> donner des consignes précises et contrôler le résultat</span><span lang="en"><b>Working with AI:</b> giving precise instructions and checking the output</span></li></ul></div></div>
+  
+  <div class="next"><a href="../#projets"><span lang="fr">Tous les projets</span><span lang="en">All projects</span></a><a href="https://github.com/fbgs006/AniGUI"><span lang="fr">Voir le code sur GitHub</span><span lang="en">View the code on GitHub</span></a><a href="ctf.html"><span lang="fr">Projet suivant :</span><span lang="en">Next project:</span>&nbsp;<span lang="fr">Plateforme CTF</span><span lang="en">CTF platform</span></a></div>
+</div></section></main>
+<footer><div class="wrap"><span>© 2026 Miraç Altun</span></div></footer>
+<script>
+{
+  const root=document.documentElement,btn=document.getElementById('lg');
+  const set=l=>{root.lang=l;btn.textContent=l==='fr'?'EN':'FR';btn.setAttribute('aria-label',l==='fr'?'Switch to English':'Passer en français');document.querySelectorAll('img[data-en]').forEach(i=>{i.dataset.fr??=i.alt;i.alt=l==='fr'?i.dataset.fr:i.dataset.en});try{localStorage.setItem('lang',l)}catch{}};
+  let saved=null;try{saved=localStorage.getItem('lang')}catch{}
+  set(saved||((navigator.language||'fr').startsWith('fr')?'fr':'en'));
+  btn.addEventListener('click',()=>set(root.lang==='fr'?'en':'fr'));
+}
+</script>
+</body>
+</html>
